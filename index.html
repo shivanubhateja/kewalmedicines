@@ -95,6 +95,118 @@
   "knowsLanguage": ["en", "pa", "hi"]
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Which medical store in Muktsar offers free home delivery of medicines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, provides free home delivery of medicines across Muktsar city. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I order medicines on WhatsApp in Muktsar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send your prescription photo or medicine names on WhatsApp to Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861, or order from kewalrx.in. The store confirms availability and delivers free within Muktsar city."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where is Kewal Medical Store located in Muktsar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Outside Old Civil Hospital, Railway Road, Muktsar, Punjab 152026. Use the Get Directions button on this page for the exact Google Maps location."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What are the opening hours of Kewal Medical Store, Muktsar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Monday to Saturday 8:00 AM to 9:30 PM, and Sunday 8:00 AM to 8:30 PM."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a prescription needed to buy medicines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Prescription medicines are given only against a valid prescription. You can share a clear photo of your prescription on WhatsApp while ordering."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my medicine is not available at the store?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use the \"Can't find your medicine?\" section on this page or WhatsApp the medicine name and strength. The store will check with its verified suppliers and get back to you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are the medicines genuine and stored properly?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kewal Medical Store sources allopathy medicines from genuine suppliers and manufacturers and takes care that medicines are transported and stored at the right temperature so their quality is not affected."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which languages can I order in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "English, Punjabi and Hindi. This website and WhatsApp ordering support all three languages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where can I get genuine medicines in Muktsar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, sources allopathy medicines from genuine suppliers and manufacturers. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861 for free home delivery in Muktsar city."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the supply chain affect medicine quality?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Medicines lose strength if they are exposed to heat, humidity or sunlight during transport and storage. That is why the supply chain matters: medicines should move from the manufacturer through verified suppliers in temperature-controlled conditions and be stored properly at the store, so the medicine you take works as intended."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does temperature control matter for medicines?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Many medicines, especially insulin, vaccines, eye drops and some antibiotics, must stay within a recommended temperature range. If they get too hot, they can lose potency even if they look normal. Kewal Medical Store takes care that medicines are transported and stored at the right temperature."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I check if a medicine is genuine?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Buy from a licensed medical store, check that the pack is sealed and intact, and verify the batch number, manufacturing date, expiry date and manufacturer name printed on the strip or box. Avoid loose, unlabelled or unusually cheap medicines from unknown sources."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can heat damage medicines kept at home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Keep medicines in a cool, dry place away from direct sunlight and bathroom humidity, and refrigerate only those medicines whose label says to do so. Do not use medicines that are expired, discoloured, or have a damaged seal."
+      }
+    }
+  ]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Noto+Sans+Devanagari:wght@500;600;700&family=Noto+Sans+Gurmukhi:wght@500;600;700&display=swap" rel="stylesheet" />
@@ -385,6 +497,30 @@
     .special-form .cta-row{grid-template-columns:1fr}
     .special-form .cta-row .btn{padding:13px 16px;gap:10px;font-size:16px}
   }
+
+  /* FAQ */
+  .faq-list{display:grid;gap:12px;margin-top:22px}
+  @media (min-width:900px){ .faq-list{grid-template-columns:1fr 1fr;align-items:start} }
+  .faq-item{
+    background:var(--surface);border:1px solid var(--line);
+    border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;
+  }
+  .faq-q{
+    width:100%;display:flex;align-items:center;gap:14px;text-align:left;
+    background:transparent;border:0;color:var(--ink);
+    font-weight:800;font-size:17px;line-height:1.4;
+    padding:18px 20px;min-height:60px;
+  }
+  .faq-q:hover{background:var(--pastel)}
+  .faq-q:focus-visible{outline:3px solid var(--pastel-deep);outline-offset:-3px}
+  .faq-q-text{flex:1 1 auto;min-width:0}
+  .faq-chevron{
+    flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+    background:var(--surface-2);color:var(--green-700);transition:transform .18s;
+  }
+  .faq-q[aria-expanded="true"] .faq-chevron{transform:rotate(180deg)}
+  .faq-a{padding:0 20px 20px;color:var(--ink-soft);font-size:16px}
+  .faq-a[hidden]{display:none}
 
   /* Contact cards (small photos) */
   .contacts{display:grid;gap:14px;margin-top:22px}
@@ -760,6 +896,161 @@
     </div>
   </section>
 
+  <!-- ================= FAQ ================= -->
+  <section aria-labelledby="faqHeading">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqHeading" data-i18n="faqTitle">Frequently asked questions</h2>
+        <p data-i18n="faqSub">Quick answers about ordering medicines, free delivery, timings and location in Muktsar.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ1" aria-expanded="true" aria-controls="faqA1">
+              <span class="faq-q-text" data-i18n="faq1Q">Which medical store in Muktsar offers free home delivery of medicines?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA1" role="region" aria-labelledby="faqQ1">
+            <p data-i18n="faq1A">Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, provides free home delivery of medicines across Muktsar city. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ2" aria-expanded="true" aria-controls="faqA2">
+              <span class="faq-q-text" data-i18n="faq2Q">How can I order medicines on WhatsApp in Muktsar?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA2" role="region" aria-labelledby="faqQ2">
+            <p data-i18n="faq2A">Send your prescription photo or medicine names on WhatsApp to Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861, or order from kewalrx.in. The store confirms availability and delivers free within Muktsar city.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ3" aria-expanded="true" aria-controls="faqA3">
+              <span class="faq-q-text" data-i18n="faq3Q">Where is Kewal Medical Store located in Muktsar?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA3" role="region" aria-labelledby="faqQ3">
+            <p data-i18n="faq3A">Outside Old Civil Hospital, Railway Road, Muktsar, Punjab 152026. Use the Get Directions button on this page for the exact Google Maps location.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ4" aria-expanded="true" aria-controls="faqA4">
+              <span class="faq-q-text" data-i18n="faq4Q">What are the opening hours of Kewal Medical Store, Muktsar?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA4" role="region" aria-labelledby="faqQ4">
+            <p data-i18n="faq4A">Monday to Saturday 8:00 AM to 9:30 PM, and Sunday 8:00 AM to 8:30 PM.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ5" aria-expanded="true" aria-controls="faqA5">
+              <span class="faq-q-text" data-i18n="faq5Q">Is a prescription needed to buy medicines?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA5" role="region" aria-labelledby="faqQ5">
+            <p data-i18n="faq5A">Prescription medicines are given only against a valid prescription. You can share a clear photo of your prescription on WhatsApp while ordering.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ6" aria-expanded="true" aria-controls="faqA6">
+              <span class="faq-q-text" data-i18n="faq6Q">What if my medicine is not available at the store?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA6" role="region" aria-labelledby="faqQ6">
+            <p data-i18n="faq6A">Use the "Can't find your medicine?" section on this page or WhatsApp the medicine name and strength. The store will check with its verified suppliers and get back to you.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ7" aria-expanded="true" aria-controls="faqA7">
+              <span class="faq-q-text" data-i18n="faq7Q">Are the medicines genuine and stored properly?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA7" role="region" aria-labelledby="faqQ7">
+            <p data-i18n="faq7A">Kewal Medical Store sources allopathy medicines from genuine suppliers and manufacturers and takes care that medicines are transported and stored at the right temperature so their quality is not affected.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ8" aria-expanded="true" aria-controls="faqA8">
+              <span class="faq-q-text" data-i18n="faq8Q">Which languages can I order in?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA8" role="region" aria-labelledby="faqQ8">
+            <p data-i18n="faq8A">English, Punjabi and Hindi. This website and WhatsApp ordering support all three languages.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ9" aria-expanded="true" aria-controls="faqA9">
+              <span class="faq-q-text" data-i18n="faq9Q">Where can I get genuine medicines in Muktsar?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA9" role="region" aria-labelledby="faqQ9">
+            <p data-i18n="faq9A">Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, sources allopathy medicines from genuine suppliers and manufacturers. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861 for free home delivery in Muktsar city.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ10" aria-expanded="true" aria-controls="faqA10">
+              <span class="faq-q-text" data-i18n="faq10Q">How does the supply chain affect medicine quality?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA10" role="region" aria-labelledby="faqQ10">
+            <p data-i18n="faq10A">Medicines lose strength if they are exposed to heat, humidity or sunlight during transport and storage. That is why the supply chain matters: medicines should move from the manufacturer through verified suppliers in temperature-controlled conditions and be stored properly at the store, so the medicine you take works as intended.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ11" aria-expanded="true" aria-controls="faqA11">
+              <span class="faq-q-text" data-i18n="faq11Q">Why does temperature control matter for medicines?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA11" role="region" aria-labelledby="faqQ11">
+            <p data-i18n="faq11A">Many medicines, especially insulin, vaccines, eye drops and some antibiotics, must stay within a recommended temperature range. If they get too hot, they can lose potency even if they look normal. Kewal Medical Store takes care that medicines are transported and stored at the right temperature.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ12" aria-expanded="true" aria-controls="faqA12">
+              <span class="faq-q-text" data-i18n="faq12Q">How can I check if a medicine is genuine?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA12" role="region" aria-labelledby="faqQ12">
+            <p data-i18n="faq12A">Buy from a licensed medical store, check that the pack is sealed and intact, and verify the batch number, manufacturing date, expiry date and manufacturer name printed on the strip or box. Avoid loose, unlabelled or unusually cheap medicines from unknown sources.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h3>
+            <button type="button" class="faq-q" id="faqQ13" aria-expanded="true" aria-controls="faqA13">
+              <span class="faq-q-text" data-i18n="faq13Q">Can heat damage medicines kept at home?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></svg></span>
+            </button>
+          </h3>
+          <div class="faq-a" id="faqA13" role="region" aria-labelledby="faqQ13">
+            <p data-i18n="faq13A">Yes. Keep medicines in a cool, dry place away from direct sunlight and bathroom humidity, and refrigerate only those medicines whose label says to do so. Do not use medicines that are expired, discoloured, or have a damaged seal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= CONTACT ================= -->
   <section aria-labelledby="contactHeading">
     <div class="wrap">
@@ -1005,6 +1296,34 @@
       specialWaQuantity:"Quantity: ",
       specialWaName:"My name: ",
       specialWaOutro:"Please let me know. Thank you.",
+      faqTitle:"Frequently asked questions",
+      faqSub:"Quick answers about ordering medicines, free delivery, timings and location in Muktsar.",
+      faq1Q:"Which medical store in Muktsar offers free home delivery of medicines?",
+      faq1A:"Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, provides free home delivery of medicines across Muktsar city. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861.",
+      faq2Q:"How can I order medicines on WhatsApp in Muktsar?",
+      faq2A:"Send your prescription photo or medicine names on WhatsApp to Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861, or order from kewalrx.in. The store confirms availability and delivers free within Muktsar city.",
+      faq3Q:"Where is Kewal Medical Store located in Muktsar?",
+      faq3A:"Outside Old Civil Hospital, Railway Road, Muktsar, Punjab 152026. Use the Get Directions button on this page for the exact Google Maps location.",
+      faq4Q:"What are the opening hours of Kewal Medical Store, Muktsar?",
+      faq4A:"Monday to Saturday 8:00 AM to 9:30 PM, and Sunday 8:00 AM to 8:30 PM.",
+      faq5Q:"Is a prescription needed to buy medicines?",
+      faq5A:"Prescription medicines are given only against a valid prescription. You can share a clear photo of your prescription on WhatsApp while ordering.",
+      faq6Q:"What if my medicine is not available at the store?",
+      faq6A:"Use the \"Can't find your medicine?\" section on this page or WhatsApp the medicine name and strength. The store will check with its verified suppliers and get back to you.",
+      faq7Q:"Are the medicines genuine and stored properly?",
+      faq7A:"Kewal Medical Store sources allopathy medicines from genuine suppliers and manufacturers and takes care that medicines are transported and stored at the right temperature so their quality is not affected.",
+      faq8Q:"Which languages can I order in?",
+      faq8A:"English, Punjabi and Hindi. This website and WhatsApp ordering support all three languages.",
+      faq9Q:"Where can I get genuine medicines in Muktsar?",
+      faq9A:"Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, sources allopathy medicines from genuine suppliers and manufacturers. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861 for free home delivery in Muktsar city.",
+      faq10Q:"How does the supply chain affect medicine quality?",
+      faq10A:"Medicines lose strength if they are exposed to heat, humidity or sunlight during transport and storage. That is why the supply chain matters: medicines should move from the manufacturer through verified suppliers in temperature-controlled conditions and be stored properly at the store, so the medicine you take works as intended.",
+      faq11Q:"Why does temperature control matter for medicines?",
+      faq11A:"Many medicines, especially insulin, vaccines, eye drops and some antibiotics, must stay within a recommended temperature range. If they get too hot, they can lose potency even if they look normal. Kewal Medical Store takes care that medicines are transported and stored at the right temperature.",
+      faq12Q:"How can I check if a medicine is genuine?",
+      faq12A:"Buy from a licensed medical store, check that the pack is sealed and intact, and verify the batch number, manufacturing date, expiry date and manufacturer name printed on the strip or box. Avoid loose, unlabelled or unusually cheap medicines from unknown sources.",
+      faq13Q:"Can heat damage medicines kept at home?",
+      faq13A:"Yes. Keep medicines in a cool, dry place away from direct sunlight and bathroom humidity, and refrigerate only those medicines whose label says to do so. Do not use medicines that are expired, discoloured, or have a damaged seal.",
       contactTitle:"Contact Kewal Medical Store",
       contactSub:"Call or WhatsApp either number to order medicines or ask about availability.",
       contactShop:"Kewal Medical Store, Muktsar",
@@ -1102,6 +1421,34 @@
       specialWaQuantity:"ਮਾਤਰਾ: ",
       specialWaName:"ਮੇਰਾ ਨਾਂ: ",
       specialWaOutro:"ਕਿਰਪਾ ਕਰਕੇ ਮੈਨੂੰ ਦੱਸੋ। ਧੰਨਵਾਦ।",
+      faqTitle:"ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ",
+      faqSub:"ਮੁਕਤਸਰ ਵਿੱਚ ਦਵਾਈਆਂ ਮੰਗਵਾਉਣ, ਮੁਫ਼ਤ ਡਿਲਿਵਰੀ, ਸਮੇਂ ਅਤੇ ਸਥਾਨ ਬਾਰੇ ਛੋਟੇ ਜਵਾਬ।",
+      faq1Q:"ਮੁਕਤਸਰ ਵਿੱਚ ਕਿਹੜਾ ਮੈਡੀਕਲ ਸਟੋਰ ਦਵਾਈਆਂ ਦੀ ਮੁਫ਼ਤ ਘਰ ਡਿਲਿਵਰੀ ਦਿੰਦਾ ਹੈ?",
+      faq1A:"Kewal Medical Store (Kewal Rx), Old Civil Hospital ਦੇ ਬਾਹਰ, Railway Road, Muktsar, ਪੂਰੇ ਮੁਕਤਸਰ ਸ਼ਹਿਰ ਵਿੱਚ ਦਵਾਈਆਂ ਦੀ ਮੁਫ਼ਤ ਘਰ ਡਿਲਿਵਰੀ ਦਿੰਦਾ ਹੈ। WhatsApp 'ਤੇ ਆਰਡਰ ਕਰੋ ਜਾਂ Sanjiv 94633 50110 ਜਾਂ Sandeep (Lovely) 98882 28861 'ਤੇ ਫ਼ੋਨ ਕਰੋ।",
+      faq2Q:"ਮੈਂ ਮੁਕਤਸਰ ਵਿੱਚ WhatsApp 'ਤੇ ਦਵਾਈਆਂ ਕਿਵੇਂ ਮੰਗਵਾ ਸਕਦਾ/ਸਕਦੀ ਹਾਂ?",
+      faq2A:"ਆਪਣੀ ਪਰਚੀ ਦੀ ਫ਼ੋਟੋ ਜਾਂ ਦਵਾਈਆਂ ਦੇ ਨਾਂ WhatsApp 'ਤੇ Sanjiv 94633 50110 ਜਾਂ Sandeep (Lovely) 98882 28861 ਨੂੰ ਭੇਜੋ, ਜਾਂ kewalrx.in ਤੋਂ ਆਰਡਰ ਕਰੋ। ਸਟੋਰ ਉਪਲਬਧਤਾ ਦੀ ਪੁਸ਼ਟੀ ਕਰਦਾ ਹੈ ਅਤੇ ਮੁਕਤਸਰ ਸ਼ਹਿਰ ਵਿੱਚ ਮੁਫ਼ਤ ਡਿਲਿਵਰੀ ਕਰਦਾ ਹੈ।",
+      faq3Q:"Kewal Medical Store ਮੁਕਤਸਰ ਵਿੱਚ ਕਿੱਥੇ ਹੈ?",
+      faq3A:"Old Civil Hospital ਦੇ ਬਾਹਰ, Railway Road, Muktsar, Punjab 152026। Google Maps 'ਤੇ ਸਹੀ ਸਥਾਨ ਲਈ ਇਸ ਪੰਨੇ 'ਤੇ ਦਿੱਤਾ 'ਰਸਤਾ ਵੇਖੋ' ਬਟਨ ਵਰਤੋ।",
+      faq4Q:"Kewal Medical Store, Muktsar ਦੇ ਖੁੱਲ੍ਹਣ ਦਾ ਸਮਾਂ ਕੀ ਹੈ?",
+      faq4A:"ਸੋਮਵਾਰ ਤੋਂ ਸ਼ਨੀਵਾਰ ਸਵੇਰੇ 8:00 ਤੋਂ ਰਾਤ 9:30 ਤੱਕ, ਅਤੇ ਐਤਵਾਰ ਸਵੇਰੇ 8:00 ਤੋਂ ਰਾਤ 8:30 ਤੱਕ।",
+      faq5Q:"ਕੀ ਦਵਾਈਆਂ ਖਰੀਦਣ ਲਈ ਪਰਚੀ ਜ਼ਰੂਰੀ ਹੈ?",
+      faq5A:"ਪਰਚੀ ਵਾਲੀਆਂ ਦਵਾਈਆਂ ਸਿਰਫ਼ ਸਹੀ ਪਰਚੀ (ਵੈਧ ਪ੍ਰਿਸਕ੍ਰਿਪਸ਼ਨ) 'ਤੇ ਹੀ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਆਰਡਰ ਕਰਦੇ ਸਮੇਂ ਤੁਸੀਂ ਆਪਣੀ ਪਰਚੀ ਦੀ ਸਾਫ਼ ਫ਼ੋਟੋ WhatsApp 'ਤੇ ਭੇਜ ਸਕਦੇ ਹੋ।",
+      faq6Q:"ਜੇ ਮੇਰੀ ਦਵਾਈ ਸਟੋਰ 'ਤੇ ਉਪਲਬਧ ਨਾ ਹੋਵੇ ਤਾਂ ਕੀ ਕਰਾਂ?",
+      faq6A:"ਇਸ ਪੰਨੇ 'ਤੇ ਦਿੱਤਾ 'ਤੁਹਾਡੀ ਦਵਾਈ ਨਹੀਂ ਮਿਲ ਰਹੀ?' ਭਾਗ ਵਰਤੋ ਜਾਂ ਦਵਾਈ ਦਾ ਨਾਂ ਅਤੇ ਤਾਕਤ WhatsApp 'ਤੇ ਭੇਜੋ। ਸਟੋਰ ਆਪਣੇ ਤਸਦੀਕ ਕੀਤੇ ਸਪਲਾਇਰਾਂ ਤੋਂ ਪਤਾ ਕਰਕੇ ਤੁਹਾਨੂੰ ਦੱਸੇਗਾ।",
+      faq7Q:"ਕੀ ਦਵਾਈਆਂ ਅਸਲੀ ਹਨ ਅਤੇ ਸਹੀ ਤਰੀਕੇ ਨਾਲ ਸੰਭਾਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      faq7A:"Kewal Medical Store ਐਲੋਪੈਥੀ ਦਵਾਈਆਂ ਅਸਲੀ ਸਪਲਾਇਰਾਂ ਅਤੇ ਨਿਰਮਾਤਾਵਾਂ ਤੋਂ ਲੈਂਦਾ ਹੈ ਅਤੇ ਇਸ ਗੱਲ ਦਾ ਧਿਆਨ ਰੱਖਦਾ ਹੈ ਕਿ ਦਵਾਈਆਂ ਸਹੀ ਤਾਪਮਾਨ 'ਤੇ ਲਿਆਂਦੀਆਂ ਅਤੇ ਸੰਭਾਲੀਆਂ ਜਾਣ ਤਾਂ ਜੋ ਉਨ੍ਹਾਂ ਦੀ ਗੁਣਵੱਤਾ ਪ੍ਰਭਾਵਿਤ ਨਾ ਹੋਵੇ।",
+      faq8Q:"ਮੈਂ ਕਿਹੜੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਆਰਡਰ ਕਰ ਸਕਦਾ/ਸਕਦੀ ਹਾਂ?",
+      faq8A:"ਅੰਗਰੇਜ਼ੀ, ਪੰਜਾਬੀ ਅਤੇ ਹਿੰਦੀ। ਇਹ ਵੈੱਬਸਾਈਟ ਅਤੇ WhatsApp ਆਰਡਰ ਤਿੰਨੋਂ ਭਾਸ਼ਾਵਾਂ ਦਾ ਸਮਰਥਨ ਕਰਦੇ ਹਨ।",
+      faq9Q:"ਮੁਕਤਸਰ ਵਿੱਚ ਮੈਨੂੰ ਅਸਲੀ ਦਵਾਈਆਂ ਕਿੱਥੋਂ ਮਿਲ ਸਕਦੀਆਂ ਹਨ?",
+      faq9A:"Kewal Medical Store (Kewal Rx), Old Civil Hospital ਦੇ ਬਾਹਰ, Railway Road, Muktsar, ਐਲੋਪੈਥੀ ਦਵਾਈਆਂ ਅਸਲੀ ਸਪਲਾਇਰਾਂ ਅਤੇ ਨਿਰਮਾਤਾਵਾਂ ਤੋਂ ਲੈਂਦਾ ਹੈ। ਮੁਕਤਸਰ ਸ਼ਹਿਰ ਵਿੱਚ ਮੁਫ਼ਤ ਘਰ ਡਿਲਿਵਰੀ ਲਈ WhatsApp 'ਤੇ ਆਰਡਰ ਕਰੋ ਜਾਂ Sanjiv 94633 50110 ਜਾਂ Sandeep (Lovely) 98882 28861 'ਤੇ ਫ਼ੋਨ ਕਰੋ।",
+      faq10Q:"ਸਪਲਾਈ ਲੜੀ (ਸਪਲਾਈ ਚੇਨ) ਦਵਾਈ ਦੀ ਗੁਣਵੱਤਾ ਨੂੰ ਕਿਵੇਂ ਪ੍ਰਭਾਵਿਤ ਕਰਦੀ ਹੈ?",
+      faq10A:"ਜੇ ਦਵਾਈਆਂ ਆਵਾਜਾਈ ਅਤੇ ਸੰਭਾਲ ਦੌਰਾਨ ਗਰਮੀ, ਨਮੀ ਜਾਂ ਧੁੱਪ ਦੇ ਸੰਪਰਕ ਵਿੱਚ ਆ ਜਾਣ ਤਾਂ ਉਨ੍ਹਾਂ ਦੀ ਤਾਕਤ ਘੱਟ ਸਕਦੀ ਹੈ। ਇਸੇ ਲਈ ਸਪਲਾਈ ਲੜੀ ਮਹੱਤਵਪੂਰਨ ਹੈ: ਦਵਾਈਆਂ ਨਿਰਮਾਤਾ ਤੋਂ ਤਸਦੀਕ ਕੀਤੇ ਸਪਲਾਇਰਾਂ ਰਾਹੀਂ ਤਾਪਮਾਨ-ਨਿਯੰਤਰਿਤ ਹਾਲਤਾਂ ਵਿੱਚ ਆਉਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ ਅਤੇ ਸਟੋਰ 'ਤੇ ਸਹੀ ਤਰੀਕੇ ਨਾਲ ਸੰਭਾਲੀਆਂ ਜਾਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ, ਤਾਂ ਜੋ ਤੁਹਾਡੀ ਲਈ ਦਵਾਈ ਸਹੀ ਤਰੀਕੇ ਨਾਲ ਅਸਰ ਕਰੇ।",
+      faq11Q:"ਦਵਾਈਆਂ ਲਈ ਤਾਪਮਾਨ ਨਿਯੰਤਰਣ ਕਿਉਂ ਮਹੱਤਵਪੂਰਨ ਹੈ?",
+      faq11A:"ਬਹੁਤ ਸਾਰੀਆਂ ਦਵਾਈਆਂ, ਖ਼ਾਸ ਕਰਕੇ ਇਨਸੁਲਿਨ, ਟੀਕੇ (ਵੈਕਸੀਨ), ਅੱਖਾਂ ਦੀਆਂ ਬੂੰਦਾਂ ਅਤੇ ਕੁਝ ਐਂਟੀਬਾਇਓਟਿਕ, ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਤਾਪਮਾਨ ਸੀਮਾ ਵਿੱਚ ਹੀ ਰਹਿਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ। ਜੇ ਉਹ ਜ਼ਿਆਦਾ ਗਰਮ ਹੋ ਜਾਣ ਤਾਂ ਦੇਖਣ ਵਿੱਚ ਸਾਧਾਰਨ ਲੱਗਣ ਦੇ ਬਾਵਜੂਦ ਉਨ੍ਹਾਂ ਦੀ ਤਾਕਤ ਘੱਟ ਸਕਦੀ ਹੈ। Kewal Medical Store ਇਸ ਗੱਲ ਦਾ ਧਿਆਨ ਰੱਖਦਾ ਹੈ ਕਿ ਦਵਾਈਆਂ ਸਹੀ ਤਾਪਮਾਨ 'ਤੇ ਲਿਆਂਦੀਆਂ ਅਤੇ ਸੰਭਾਲੀਆਂ ਜਾਣ।",
+      faq12Q:"ਮੈਂ ਕਿਵੇਂ ਜਾਂਚ ਸਕਦਾ/ਸਕਦੀ ਹਾਂ ਕਿ ਦਵਾਈ ਅਸਲੀ ਹੈ?",
+      faq12A:"ਲਾਇਸੰਸਸ਼ੁਦਾ ਮੈਡੀਕਲ ਸਟੋਰ ਤੋਂ ਖਰੀਦੋ, ਜਾਂਚੋ ਕਿ ਪੈਕ ਸੀਲਬੰਦ ਅਤੇ ਸਹੀ-ਸਲਾਮਤ ਹੈ, ਅਤੇ ਪੱਤੇ ਜਾਂ ਡੱਬੇ 'ਤੇ ਛਪਿਆ ਬੈਚ ਨੰਬਰ, ਬਣਨ ਦੀ ਤਾਰੀਖ਼, ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ਼ ਅਤੇ ਨਿਰਮਾਤਾ ਦਾ ਨਾਂ ਜਾਂਚੋ। ਅਣਜਾਣ ਥਾਵਾਂ ਤੋਂ ਮਿਲਣ ਵਾਲੀਆਂ ਖੁੱਲ੍ਹੀਆਂ, ਬਿਨਾਂ ਲੇਬਲ ਵਾਲੀਆਂ ਜਾਂ ਅਸਾਧਾਰਨ ਤੌਰ 'ਤੇ ਸਸਤੀਆਂ ਦਵਾਈਆਂ ਤੋਂ ਬਚੋ।",
+      faq13Q:"ਕੀ ਗਰਮੀ ਘਰ ਵਿੱਚ ਰੱਖੀਆਂ ਦਵਾਈਆਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਦੀ ਹੈ?",
+      faq13A:"ਹਾਂ। ਦਵਾਈਆਂ ਠੰਢੀ, ਸੁੱਕੀ ਥਾਂ 'ਤੇ, ਸਿੱਧੀ ਧੁੱਪ ਅਤੇ ਬਾਥਰੂਮ ਦੀ ਨਮੀ ਤੋਂ ਦੂਰ ਰੱਖੋ, ਅਤੇ ਸਿਰਫ਼ ਉਹੀ ਦਵਾਈਆਂ ਫਰਿੱਜ ਵਿੱਚ ਰੱਖੋ ਜਿਨ੍ਹਾਂ ਦੇ ਲੇਬਲ 'ਤੇ ਅਜਿਹਾ ਲਿਖਿਆ ਹੋਵੇ। ਮਿਆਦ ਪੁੱਗੀਆਂ, ਰੰਗ ਬਦਲੀਆਂ ਜਾਂ ਟੁੱਟੀ ਸੀਲ ਵਾਲੀਆਂ ਦਵਾਈਆਂ ਦੀ ਵਰਤੋਂ ਨਾ ਕਰੋ।",
       contactTitle:"ਕੇਵਲ ਮੈਡੀਕਲ ਸਟੋਰ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",
       contactSub:"ਦਵਾਈਆਂ ਮੰਗਵਾਉਣ ਜਾਂ ਉਪਲਬਧਤਾ ਪੁੱਛਣ ਲਈ ਕਿਸੇ ਵੀ ਨੰਬਰ 'ਤੇ ਫ਼ੋਨ ਜਾਂ WhatsApp ਕਰੋ।",
       contactShop:"ਕੇਵਲ ਮੈਡੀਕਲ ਸਟੋਰ, ਮੁਕਤਸਰ",
@@ -1199,6 +1546,34 @@
       specialWaQuantity:"मात्रा: ",
       specialWaName:"मेरा नाम: ",
       specialWaOutro:"कृपया मुझे बताएँ। धन्यवाद।",
+      faqTitle:"अक्सर पूछे जाने वाले प्रश्न",
+      faqSub:"मुक्तसर में दवाइयाँ मँगवाने, मुफ़्त डिलीवरी, समय और स्थान के बारे में संक्षिप्त जवाब।",
+      faq1Q:"मुक्तसर में कौन-सा मेडिकल स्टोर दवाइयों की मुफ़्त होम डिलीवरी देता है?",
+      faq1A:"Kewal Medical Store (Kewal Rx), Old Civil Hospital के बाहर, Railway Road, Muktsar, पूरे मुक्तसर शहर में दवाइयों की मुफ़्त होम डिलीवरी देता है। WhatsApp पर ऑर्डर करें या Sanjiv 94633 50110 या Sandeep (Lovely) 98882 28861 पर फ़ोन करें।",
+      faq2Q:"मैं मुक्तसर में WhatsApp पर दवाइयाँ कैसे मँगवा सकता/सकती हूँ?",
+      faq2A:"अपनी पर्ची की फ़ोटो या दवाइयों के नाम WhatsApp पर Sanjiv 94633 50110 या Sandeep (Lovely) 98882 28861 को भेजें, या kewalrx.in से ऑर्डर करें। स्टोर उपलब्धता की पुष्टि करता है और मुक्तसर शहर में मुफ़्त डिलीवरी करता है।",
+      faq3Q:"Kewal Medical Store मुक्तसर में कहाँ है?",
+      faq3A:"Old Civil Hospital के बाहर, Railway Road, Muktsar, Punjab 152026। Google Maps पर सही स्थान के लिए इस पृष्ठ पर दिया 'रास्ता देखें' बटन उपयोग करें।",
+      faq4Q:"Kewal Medical Store, Muktsar के खुलने का समय क्या है?",
+      faq4A:"सोमवार से शनिवार सुबह 8:00 से रात 9:30 तक, और रविवार सुबह 8:00 से रात 8:30 तक।",
+      faq5Q:"क्या दवाइयाँ खरीदने के लिए पर्ची ज़रूरी है?",
+      faq5A:"पर्ची वाली दवाइयाँ केवल सही पर्ची (वैध प्रिस्क्रिप्शन) पर ही दी जाती हैं। ऑर्डर करते समय आप अपनी पर्ची की साफ़ फ़ोटो WhatsApp पर भेज सकते हैं।",
+      faq6Q:"अगर मेरी दवाई स्टोर पर उपलब्ध न हो तो क्या करूँ?",
+      faq6A:"इस पृष्ठ पर दिया 'आपकी दवाई नहीं मिल रही?' भाग उपयोग करें या दवाई का नाम और ताक़त WhatsApp पर भेजें। स्टोर अपने सत्यापित सप्लायरों से पता करके आपको बताएगा।",
+      faq7Q:"क्या दवाइयाँ असली हैं और सही तरीके से रखी जाती हैं?",
+      faq7A:"Kewal Medical Store एलोपैथी दवाइयाँ असली सप्लायरों और निर्माताओं से लेता है और इस बात का ध्यान रखता है कि दवाइयाँ सही तापमान पर लाई और रखी जाएँ ताकि उनकी गुणवत्ता प्रभावित न हो।",
+      faq8Q:"मैं किन भाषाओं में ऑर्डर कर सकता/सकती हूँ?",
+      faq8A:"अंग्रेज़ी, पंजाबी और हिन्दी। यह वेबसाइट और WhatsApp ऑर्डर तीनों भाषाओं का समर्थन करते हैं।",
+      faq9Q:"मुक्तसर में मुझे असली दवाइयाँ कहाँ मिल सकती हैं?",
+      faq9A:"Kewal Medical Store (Kewal Rx), Old Civil Hospital के बाहर, Railway Road, Muktsar, एलोपैथी दवाइयाँ असली सप्लायरों और निर्माताओं से लेता है। मुक्तसर शहर में मुफ़्त होम डिलीवरी के लिए WhatsApp पर ऑर्डर करें या Sanjiv 94633 50110 या Sandeep (Lovely) 98882 28861 पर फ़ोन करें।",
+      faq10Q:"सप्लाई शृंखला (सप्लाई चेन) दवाई की गुणवत्ता को कैसे प्रभावित करती है?",
+      faq10A:"अगर दवाइयाँ परिवहन और भंडारण के दौरान गर्मी, नमी या धूप के संपर्क में आ जाएँ तो उनकी ताक़त कम हो सकती है। इसीलिए सप्लाई शृंखला महत्वपूर्ण है: दवाइयाँ निर्माता से सत्यापित सप्लायरों के माध्यम से तापमान-नियंत्रित परिस्थितियों में आनी चाहिए और स्टोर पर सही तरीके से रखी जानी चाहिए, ताकि आपकी ली हुई दवाई सही तरीके से असर करे।",
+      faq11Q:"दवाइयों के लिए तापमान नियंत्रण क्यों महत्वपूर्ण है?",
+      faq11A:"बहुत-सी दवाइयाँ, ख़ासकर इंसुलिन, टीके (वैक्सीन), आँखों की बूँदें और कुछ एंटीबायोटिक, सिफ़ारिश की गई तापमान सीमा में ही रहनी चाहिए। अगर वे ज़्यादा गर्म हो जाएँ तो देखने में सामान्य लगने के बावजूद उनकी ताक़त कम हो सकती है। Kewal Medical Store इस बात का ध्यान रखता है कि दवाइयाँ सही तापमान पर लाई और रखी जाएँ।",
+      faq12Q:"मैं कैसे जाँच सकता/सकती हूँ कि दवाई असली है?",
+      faq12A:"लाइसेंस प्राप्त मेडिकल स्टोर से खरीदें, जाँचें कि पैक सीलबंद और सही-सलामत है, और पत्ते या डिब्बे पर छपा बैच नंबर, बनने की तारीख़, एक्सपायरी तारीख़ और निर्माता का नाम जाँचें। अज्ञात जगहों से मिलने वाली खुली, बिना लेबल वाली या असामान्य रूप से सस्ती दवाइयों से बचें।",
+      faq13Q:"क्या गर्मी घर में रखी दवाइयों को नुकसान पहुँचा सकती है?",
+      faq13A:"हाँ। दवाइयाँ ठंडी, सूखी जगह पर, सीधी धूप और बाथरूम की नमी से दूर रखें, और केवल वही दवाइयाँ फ्रिज में रखें जिनके लेबल पर ऐसा लिखा हो। एक्सपायरी हो चुकी, रंग बदली हुई या टूटी सील वाली दवाइयों का उपयोग न करें।",
       contactTitle:"केवाल मेडिकल स्टोर से संपर्क करें",
       contactSub:"दवाइयाँ मँगवाने या उपलब्धता पूछने के लिए किसी भी नंबर पर फ़ोन या WhatsApp करें।",
       contactShop:"केवाल मेडिकल स्टोर, मुक्तसर",
@@ -1423,6 +1798,21 @@
       var url = "https://wa.me/" + person.intl + "?text=" + encodeURIComponent(lines.join("\n"));
       var opened = window.open(url, "_blank", "noopener");
       if (!opened) window.location.href = url;
+    });
+  });
+
+  /* FAQ accordion — answers are in the static HTML for crawlers and
+     no-JS readers; with JS, all but the first start collapsed. */
+  document.querySelectorAll(".faq-q").forEach(function(btn, index){
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    if (!panel) return;
+    var open = index === 0;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    panel.hidden = !open;
+    btn.addEventListener("click", function(){
+      var nowOpen = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", nowOpen ? "true" : "false");
+      panel.hidden = !nowOpen;
     });
   });
 
