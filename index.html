@@ -708,6 +708,22 @@
     font-weight:700;font-size:15.5px;line-height:1.45;
     background:var(--pastel);border:1px solid var(--line);color:var(--green-800);
   }
+  .scan-tips{
+    margin-top:12px;font-weight:700;font-size:14.5px;line-height:1.5;
+    color:var(--ink-soft);
+  }
+  #scanReader{position:absolute;inset:0}
+  #scanReader[hidden]{display:none}
+  #scanReader video{width:100%!important;height:100%!important;object-fit:cover;display:block}
+  .scan-camera-actions{display:grid;gap:10px;margin-top:12px}
+  @media (min-width:520px){ .scan-camera-actions{grid-template-columns:1fr 1fr} }
+  .scan-camera-actions .btn-stop-scan{margin-top:0}
+  .btn-torch{
+    width:100%;background:var(--pastel);color:var(--green-800);
+    border:1.5px solid var(--green-600);border-radius:16px;padding:14px 16px;
+    min-height:54px;font-weight:800;font-size:16.5px;
+  }
+  .btn-torch[hidden]{display:none}
   .scan-status[hidden]{display:none}
   .scan-status.error{background:#fff1f2;border-color:#fda4af;color:#881337}
   .btn-stop-scan{
@@ -1137,12 +1153,18 @@
               </div>
             </div>
 
+            <p class="scan-tips" data-scan-i18n="scanTips">Tip: scan in good light, hold the phone 10–15 cm from the strip and fill the frame with the code. If the camera struggles, take a close photo and use “Upload a photo of the code”.</p>
+
             <div class="scan-camera" id="scanCameraBox" hidden>
               <div class="scan-video-frame">
                 <video id="scanVideo" playsinline muted autoplay aria-label="Camera preview"></video>
-                <div class="scan-frame-guide" aria-hidden="true"></div>
+                <div id="scanReader" hidden></div>
+                <div class="scan-frame-guide" id="scanFrameGuide" aria-hidden="true"></div>
               </div>
-              <button type="button" class="btn-stop-scan" id="scanStopBtn" data-scan-i18n="stopBtn">Stop camera</button>
+              <div class="scan-camera-actions">
+                <button type="button" class="btn-torch" id="scanTorchBtn" aria-pressed="false" hidden>Turn on torch</button>
+                <button type="button" class="btn-stop-scan" id="scanStopBtn" data-scan-i18n="stopBtn">Stop camera</button>
+              </div>
             </div>
             <p class="scan-status" id="scanStatus" role="status" aria-live="polite" hidden></p>
 
@@ -2507,6 +2529,10 @@
       expiryLabel:"Expiry month & year",
       checkExpiryBtn:"Check expiry",
       privacy:"Scanning happens on your phone. Nothing is uploaded or stored.",
+      scanTips:"Tip: scan in good light, hold the phone 10–15 cm from the strip and fill the frame with the code. If the camera struggles, take a close photo and use \u201CUpload a photo of the code\u201D.",
+      torchOn:"Turn on torch",
+      torchOff:"Turn off torch",
+      cameraSlowHint:"Still scanning… hold steady in good light, 10–15 cm from the code. If it does not read, stop the camera and upload a close photo of the code instead.",
       resultPlaceholder:"Your result will appear here — medicine details, expiry check and a list to match with your strip.",
       resultTitle:"What the code says",
       matchTitle:"Now match with your strip",
@@ -2525,7 +2551,7 @@
       red6:"Strip looks reprinted or repacked",
       helpLabel:"Still not sure? WhatsApp us a photo of the strip — choose a number",
       cameraStarting:"Starting camera…",
-      cameraPoint:"Point the camera at the QR code or barcode on the strip. Keep it steady and well lit.",
+      cameraPoint:"Scanning… point the camera at the QR code or barcode, 10–15 cm away, and hold steady in good light.",
       cameraDenied:"Camera permission was not given, so scanning cannot start. You can upload a photo of the code, paste the code text, or check the expiry date manually below.",
       cameraUnavailable:"Camera scanning is not available in this browser. You can upload a photo of the code, paste the code text, or check the expiry date manually below.",
       decoderLoading:"Loading the scanner…",
@@ -2579,6 +2605,10 @@
       expiryLabel:"ਮਿਆਦ ਪੁੱਗਣ ਦਾ ਮਹੀਨਾ ਅਤੇ ਸਾਲ",
       checkExpiryBtn:"ਮਿਆਦ ਜਾਂਚੋ",
       privacy:"ਸਕੈਨਿੰਗ ਤੁਹਾਡੇ ਫ਼ੋਨ 'ਤੇ ਹੀ ਹੁੰਦੀ ਹੈ। ਕੁਝ ਵੀ ਅੱਪਲੋਡ ਜਾਂ ਸਟੋਰ ਨਹੀਂ ਹੁੰਦਾ।",
+      scanTips:"ਸੁਝਾਅ: ਚੰਗੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਸਕੈਨ ਕਰੋ, ਫ਼ੋਨ ਪੱਤੇ ਤੋਂ 10–15 ਸੈਂਟੀਮੀਟਰ ਦੂਰ ਰੱਖੋ ਅਤੇ ਕੋਡ ਨੂੰ ਫਰੇਮ ਵਿੱਚ ਭਰੋ। ਜੇ ਕੈਮਰਾ ਨਾ ਪੜ੍ਹੇ ਤਾਂ ਨੇੜੇ ਦੀ ਫ਼ੋਟੋ ਲੈ ਕੇ \u201Cਕੋਡ ਦੀ ਫ਼ੋਟੋ ਅੱਪਲੋਡ ਕਰੋ\u201D ਵਰਤੋ।",
+      torchOn:"ਟੌਰਚ ਚਾਲੂ ਕਰੋ",
+      torchOff:"ਟੌਰਚ ਬੰਦ ਕਰੋ",
+      cameraSlowHint:"ਅਜੇ ਵੀ ਸਕੈਨ ਹੋ ਰਿਹਾ ਹੈ… ਚੰਗੀ ਰੌਸ਼ਨੀ ਵਿੱਚ, ਕੋਡ ਤੋਂ 10–15 ਸੈਂਟੀਮੀਟਰ ਦੂਰ ਫ਼ੋਨ ਸਥਿਰ ਰੱਖੋ। ਜੇ ਨਾ ਪੜ੍ਹੇ ਤਾਂ ਕੈਮਰਾ ਬੰਦ ਕਰਕੇ ਕੋਡ ਦੀ ਨੇੜੇ ਦੀ ਫ਼ੋਟੋ ਅੱਪਲੋਡ ਕਰੋ।",
       resultPlaceholder:"ਤੁਹਾਡਾ ਨਤੀਜਾ ਇੱਥੇ ਦਿਖੇਗਾ — ਦਵਾਈ ਦੇ ਵੇਰਵੇ, ਮਿਆਦ ਦੀ ਜਾਂਚ ਅਤੇ ਪੱਤੇ ਨਾਲ ਮਿਲਾਉਣ ਦੀ ਸੂਚੀ।",
       resultTitle:"ਕੋਡ ਕੀ ਕਹਿੰਦਾ ਹੈ",
       matchTitle:"ਹੁਣ ਆਪਣੇ ਪੱਤੇ ਨਾਲ ਮਿਲਾਓ",
@@ -2597,7 +2627,7 @@
       red6:"ਪੱਤਾ ਦੁਬਾਰਾ ਛਪਿਆ ਜਾਂ ਦੁਬਾਰਾ ਪੈਕ ਕੀਤਾ ਲੱਗਦਾ ਹੈ",
       helpLabel:"ਫਿਰ ਵੀ ਪੱਕਾ ਨਹੀਂ? ਪੱਤੇ ਦੀ ਫ਼ੋਟੋ WhatsApp ਕਰੋ — ਨੰਬਰ ਚੁਣੋ",
       cameraStarting:"ਕੈਮਰਾ ਸ਼ੁਰੂ ਹੋ ਰਿਹਾ ਹੈ…",
-      cameraPoint:"ਕੈਮਰਾ ਪੱਤੇ 'ਤੇ QR ਕੋਡ ਜਾਂ ਬਾਰਕੋਡ ਵੱਲ ਕਰੋ। ਫ਼ੋਨ ਸਥਿਰ ਰੱਖੋ ਅਤੇ ਰੌਸ਼ਨੀ ਚੰਗੀ ਹੋਵੇ।",
+      cameraPoint:"ਸਕੈਨ ਹੋ ਰਿਹਾ ਹੈ… ਕੈਮਰਾ QR ਕੋਡ ਜਾਂ ਬਾਰਕੋਡ ਵੱਲ, 10–15 ਸੈਂਟੀਮੀਟਰ ਦੂਰ ਰੱਖੋ ਅਤੇ ਚੰਗੀ ਰੌਸ਼ਨੀ ਵਿੱਚ ਸਥਿਰ ਰੱਖੋ।",
       cameraDenied:"ਕੈਮਰੇ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਮਿਲੀ, ਇਸ ਲਈ ਸਕੈਨਿੰਗ ਸ਼ੁਰੂ ਨਹੀਂ ਹੋ ਸਕਦੀ। ਤੁਸੀਂ ਕੋਡ ਦੀ ਫ਼ੋਟੋ ਅੱਪਲੋਡ ਕਰ ਸਕਦੇ ਹੋ, ਕੋਡ ਦਾ ਟੈਕਸਟ ਪੇਸਟ ਕਰ ਸਕਦੇ ਹੋ, ਜਾਂ ਹੇਠਾਂ ਮਿਆਦ ਦੀ ਤਾਰੀਖ਼ ਹੱਥੀਂ ਜਾਂਚ ਸਕਦੇ ਹੋ।",
       cameraUnavailable:"ਇਸ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਕੈਮਰਾ ਸਕੈਨਿੰਗ ਉਪਲਬਧ ਨਹੀਂ ਹੈ। ਤੁਸੀਂ ਕੋਡ ਦੀ ਫ਼ੋਟੋ ਅੱਪਲੋਡ ਕਰ ਸਕਦੇ ਹੋ, ਕੋਡ ਦਾ ਟੈਕਸਟ ਪੇਸਟ ਕਰ ਸਕਦੇ ਹੋ, ਜਾਂ ਹੇਠਾਂ ਮਿਆਦ ਦੀ ਤਾਰੀਖ਼ ਹੱਥੀਂ ਜਾਂਚ ਸਕਦੇ ਹੋ।",
       decoderLoading:"ਸਕੈਨਰ ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ…",
@@ -2651,6 +2681,10 @@
       expiryLabel:"एक्सपायरी महीना और साल",
       checkExpiryBtn:"एक्सपायरी जाँचें",
       privacy:"स्कैनिंग आपके फ़ोन पर ही होती है। कुछ भी अपलोड या स्टोर नहीं होता।",
+      scanTips:"सुझाव: अच्छी रोशनी में स्कैन करें, फ़ोन पत्ते से 10–15 सेमी दूर रखें और कोड को फ्रेम में भरें। अगर कैमरा न पढ़े तो पास की फ़ोटो लेकर \u201Cकोड की फ़ोटो अपलोड करें\u201D उपयोग करें।",
+      torchOn:"टॉर्च चालू करें",
+      torchOff:"टॉर्च बंद करें",
+      cameraSlowHint:"अभी भी स्कैन हो रहा है… अच्छी रोशनी में, कोड से 10–15 सेमी दूर फ़ोन स्थिर रखें। अगर न पढ़े तो कैमरा बंद करके कोड की पास की फ़ोटो अपलोड करें।",
       resultPlaceholder:"आपका परिणाम यहाँ दिखेगा — दवाई के विवरण, एक्सपायरी जाँच और पत्ते से मिलाने की सूची।",
       resultTitle:"कोड क्या कहता है",
       matchTitle:"अब अपने पत्ते से मिलाएँ",
@@ -2669,7 +2703,7 @@
       red6:"पत्ता दोबारा छपा या दोबारा पैक किया लगता है",
       helpLabel:"फिर भी पक्का नहीं? पत्ते की फ़ोटो WhatsApp करें — नंबर चुनें",
       cameraStarting:"कैमरा शुरू हो रहा है…",
-      cameraPoint:"कैमरा पत्ते पर QR कोड या बारकोड की ओर करें। फ़ोन स्थिर रखें और रोशनी अच्छी हो।",
+      cameraPoint:"स्कैन हो रहा है… कैमरा QR कोड या बारकोड की ओर, 10–15 सेमी दूर रखें और अच्छी रोशनी में स्थिर रखें।",
       cameraDenied:"कैमरे की अनुमति नहीं मिली, इसलिए स्कैनिंग शुरू नहीं हो सकती। आप कोड की फ़ोटो अपलोड कर सकते हैं, कोड का टेक्स्ट पेस्ट कर सकते हैं, या नीचे एक्सपायरी तारीख़ हाथ से जाँच सकते हैं।",
       cameraUnavailable:"इस ब्राउज़र में कैमरा स्कैनिंग उपलब्ध नहीं है। आप कोड की फ़ोटो अपलोड कर सकते हैं, कोड का टेक्स्ट पेस्ट कर सकते हैं, या नीचे एक्सपायरी तारीख़ हाथ से जाँच सकते हैं।",
       decoderLoading:"स्कैनर लोड हो रहा है…",
@@ -3119,55 +3153,114 @@
     showResult(parsePayload(text), method);
   }
 
-  /* ---------- Camera scanning ---------- */
+  /* ---------- Camera scanning ----------
+     Android Chrome: native BarcodeDetector.
+     iOS Safari (no BarcodeDetector): html5-qrcode 2.3.8 UMD build
+     (global Html5Qrcode), lazy-loaded on tap with a fallback CDN.
+     NOTE: the previous build loaded @zxing/library, whose UMD bundle
+     does not export any browser camera reader, so scanning could
+     never start on iPhone. Do not switch back to it. */
   var stream = null;
-  var zxingReader = null;
+  var html5Scanner = null;
+  var html5Running = false;
   var scanning = false;
   var scanToken = 0;
-  var zxingPromise = null;
+  var scannerPromise = null;
+  var torchOn = false;
+  var slowHintTimer = null;
+  var SCANNER_CDNS = [
+    "https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js",
+    "https://cdn.jsdelivr.net/npm/html5-qrcode@2.3.8/html5-qrcode.min.js"
+  ];
 
-  function loadZxing(){
-    if (window.ZXing && window.ZXing.BrowserMultiFormatReader) return Promise.resolve(window.ZXing);
-    if (zxingPromise) return zxingPromise;
-    zxingPromise = new Promise(function(resolve, reject){
+  function scannerReady(){
+    return !!(window.Html5Qrcode && window.Html5QrcodeSupportedFormats);
+  }
+  function loadScannerFrom(url){
+    return new Promise(function(resolve, reject){
       var script = document.createElement("script");
-      script.src = "https://unpkg.com/@zxing/library@0.21.3/umd/index.min.js";
+      script.src = url;
       script.async = true;
-      var timer = window.setTimeout(function(){ reject(new Error("decoder-timeout")); }, 15000);
+      var timer = window.setTimeout(function(){ reject(new Error("decoder-timeout")); }, 12000);
       script.onload = function(){
         window.clearTimeout(timer);
-        if (window.ZXing && window.ZXing.BrowserMultiFormatReader) resolve(window.ZXing);
+        if (scannerReady()) resolve(window.Html5Qrcode);
         else reject(new Error("decoder-missing"));
       };
       script.onerror = function(){
         window.clearTimeout(timer);
-        zxingPromise = null;
         reject(new Error("decoder-load"));
       };
       document.head.appendChild(script);
     });
-    return zxingPromise;
+  }
+  function loadScanner(){
+    if (scannerReady()) return Promise.resolve(window.Html5Qrcode);
+    if (scannerPromise) return scannerPromise;
+    scannerPromise = loadScannerFrom(SCANNER_CDNS[0]).catch(function(){
+      return loadScannerFrom(SCANNER_CDNS[1]);
+    }).catch(function(err){
+      scannerPromise = null; /* allow a retry on the next tap */
+      throw err;
+    });
+    return scannerPromise;
+  }
+  function getScanner(){
+    if (html5Scanner) return html5Scanner;
+    var F = window.Html5QrcodeSupportedFormats;
+    html5Scanner = new window.Html5Qrcode("scanReader", {
+      formatsToSupport: [
+        F.QR_CODE, F.DATA_MATRIX, F.AZTEC, F.PDF_417,
+        F.EAN_13, F.EAN_8, F.UPC_A, F.UPC_E,
+        F.CODE_128, F.CODE_39, F.CODE_93, F.ITF, F.CODABAR
+      ],
+      verbose: false
+    });
+    return html5Scanner;
+  }
+  function setTorchButton(visible){
+    var btn = el("scanTorchBtn");
+    if (!btn) return;
+    btn.hidden = !visible;
+    btn.textContent = torchOn ? t().torchOff : t().torchOn;
+    btn.setAttribute("aria-pressed", torchOn ? "true" : "false");
   }
   function stopCamera(){
     scanToken++;
     scanning = false;
-    if (zxingReader) {
-      try { zxingReader.reset(); } catch (e) {}
-      zxingReader = null;
-    }
+    torchOn = false;
+    if (slowHintTimer) { window.clearTimeout(slowHintTimer); slowHintTimer = null; }
+    setTorchButton(false);
     if (stream) {
       stream.getTracks().forEach(function(track){ try { track.stop(); } catch (e) {} });
       stream = null;
     }
+    var stopped = Promise.resolve();
+    if (html5Scanner && html5Running) {
+      html5Running = false;
+      var scanner = html5Scanner;
+      stopped = scanner.stop().then(function(){
+        try { scanner.clear(); } catch (e) {}
+      }).catch(function(){
+        try { scanner.clear(); } catch (e) {}
+      });
+    } else if (html5Scanner) {
+      try { html5Scanner.clear(); } catch (e) {}
+    }
     var video = el("scanVideo");
-    if (video) { try { video.pause(); } catch (e) {} video.srcObject = null; }
+    if (video) { try { video.pause(); } catch (e) {} video.srcObject = null; video.hidden = false; }
+    var reader = el("scanReader");
+    if (reader) reader.hidden = true;
+    var guide = el("scanFrameGuide");
+    if (guide) guide.hidden = false;
     el("scanCameraBox").hidden = true;
+    return stopped;
   }
   function cameraErrorKey(err){
-    var name = err && err.name ? err.name : "";
-    var msg = err && err.message ? err.message : "";
-    if (msg.indexOf("decoder") === 0) return "decoderFailed";
-    if (name === "NotAllowedError" || name === "SecurityError" || name === "PermissionDeniedError") return "cameraDenied";
+    var text = String((err && err.name) || "") + " " +
+               String((err && err.message) || "") + " " + String(err || "");
+    if (text.indexOf("decoder-") !== -1) return "decoderFailed";
+    if (/NotAllowed|Permission|denied|not allowed/i.test(text)) return "cameraDenied";
     return "cameraUnavailable";
   }
   function nativeDetector(){
@@ -3183,6 +3276,33 @@
       }).catch(function(){ return make(null); });
     }
     return Promise.resolve(make(wanted));
+  }
+  function armSlowHint(token){
+    if (slowHintTimer) window.clearTimeout(slowHintTimer);
+    slowHintTimer = window.setTimeout(function(){
+      if (token === scanToken && scanning) setStatus("cameraSlowHint", false);
+    }, 20000);
+  }
+  function nativeTrackExtras(track){
+    if (!track) return;
+    try {
+      var caps = track.getCapabilities ? track.getCapabilities() : {};
+      if (caps.focusMode && caps.focusMode.indexOf("continuous") !== -1) {
+        track.applyConstraints({ advanced:[{ focusMode:"continuous" }] }).catch(function(){});
+      }
+      if (caps.torch) setTorchButton(true);
+    } catch (e) { /* extras are best-effort */ }
+  }
+  function html5TrackExtras(scanner){
+    try {
+      var caps = scanner.getRunningTrackCapabilities ?
+        scanner.getRunningTrackCapabilities() : {};
+      if (caps && caps.focusMode && caps.focusMode.indexOf("continuous") !== -1) {
+        scanner.applyVideoConstraints({ advanced:[{ focusMode:"continuous" }] })
+          .catch(function(){});
+      }
+      if (caps && caps.torch) setTorchButton(true);
+    } catch (e) { /* extras are best-effort */ }
   }
   function startCamera(){
     if (scanning) return;
@@ -3200,17 +3320,24 @@
       if (token !== scanToken) return;
       if (detector) {
         return navigator.mediaDevices.getUserMedia({
-          video:{ facingMode:{ ideal:"environment" } }, audio:false
+          video:{
+            facingMode:{ ideal:"environment" },
+            width:{ ideal:1920 }, height:{ ideal:1080 }
+          },
+          audio:false
         }).then(function(s){
           if (token !== scanToken) {
             s.getTracks().forEach(function(track){ track.stop(); });
             return;
           }
           stream = s;
+          video.hidden = false;
           video.srcObject = s;
           return video.play().then(function(){
             if (token !== scanToken) return;
+            nativeTrackExtras(s.getVideoTracks()[0]);
             setStatus("cameraPoint", false);
+            armSlowHint(token);
             var tick = function(){
               if (token !== scanToken || !scanning) return;
               detector.detect(video).then(function(codes){
@@ -3219,37 +3346,77 @@
                   handleDecoded(codes[0].rawValue, "camera");
                   return;
                 }
-                window.setTimeout(tick, 280);
+                window.setTimeout(tick, 200);
               }).catch(function(){
-                if (token === scanToken && scanning) window.setTimeout(tick, 450);
+                if (token === scanToken && scanning) window.setTimeout(tick, 400);
               });
             };
             tick();
           });
         });
       }
-      /* No native BarcodeDetector (e.g. iOS Safari): lazy-load ZXing. */
+      /* No native BarcodeDetector (iPhone Safari/Chrome): html5-qrcode. */
       setStatus("decoderLoading", false);
-      return loadZxing().then(function(ZXing){
+      return loadScanner().then(function(){
         if (token !== scanToken) return;
-        zxingReader = new ZXing.BrowserMultiFormatReader();
-        setStatus("cameraPoint", false);
-        return zxingReader.decodeFromConstraints(
-          { video:{ facingMode:{ ideal:"environment" } }, audio:false },
-          video,
-          function(result){
-            if (token !== scanToken || !scanning) return;
-            if (result && result.getText && result.getText()) {
-              handleDecoded(result.getText(), "camera");
+        var scanner = getScanner();
+        video.hidden = true;
+        var guide = el("scanFrameGuide");
+        if (guide) guide.hidden = true;
+        el("scanReader").hidden = false;
+        html5Running = true;
+        return scanner.start(
+          { facingMode:"environment" },
+          {
+            fps: 15,
+            qrbox: function(viewWidth, viewHeight){
+              var size = Math.max(200, Math.floor(Math.min(viewWidth, viewHeight) * 0.9));
+              return { width:size, height:size };
+            },
+            aspectRatio: 1.333333,
+            disableFlip: false,
+            videoConstraints: {
+              facingMode:{ ideal:"environment" },
+              width:{ ideal:1920 }, height:{ ideal:1080 }
             }
-          }
-        );
+          },
+          function(decodedText){
+            if (token !== scanToken || !scanning) return;
+            if (decodedText) handleDecoded(decodedText, "camera");
+          },
+          function(){ /* per-frame "not found" — keep scanning */ }
+        ).then(function(){
+          if (token !== scanToken) { stopCamera(); return; }
+          html5TrackExtras(scanner);
+          setStatus("cameraPoint", false);
+          armSlowHint(token);
+        });
       });
     }).catch(function(err){
       if (token !== scanToken) return;
+      html5Running = false;
       stopCamera();
       setStatus(cameraErrorKey(err), true);
     });
+  }
+  function toggleTorch(){
+    var next = !torchOn;
+    var done = function(){
+      torchOn = next;
+      setTorchButton(true);
+    };
+    try {
+      if (html5Running && html5Scanner) {
+        html5Scanner.applyVideoConstraints({ advanced:[{ torch:next }] })
+          .then(done).catch(function(){});
+      } else if (stream) {
+        var track = stream.getVideoTracks()[0];
+        if (track) {
+          track.applyConstraints({ advanced:[{ torch:next }] })
+            .then(done).catch(function(){});
+        }
+      }
+    } catch (e) { /* torch is best-effort */ }
   }
 
   /* ---------- Photo upload decoding ---------- */
@@ -3281,28 +3448,111 @@
       });
     });
   }
-  function decodeImageZxing(file){
-    return loadZxing().then(function(ZXing){
-      var reader = new ZXing.BrowserMultiFormatReader();
+  function loadImageElement(file){
+    return new Promise(function(resolve, reject){
       var url = URL.createObjectURL(file);
-      return reader.decodeFromImageUrl(url).then(function(result){
+      var img = new Image();
+      img.onload = function(){
+        resolve({ img:img, width:img.naturalWidth, height:img.naturalHeight, url:url });
+      };
+      img.onerror = function(){
         URL.revokeObjectURL(url);
-        try { reader.reset(); } catch (e) {}
-        return result && result.getText ? result.getText() : null;
-      }).catch(function(err){
-        URL.revokeObjectURL(url);
-        try { reader.reset(); } catch (e) {}
-        throw err;
+        reject(new Error("image-load"));
+      };
+      img.src = url;
+    });
+  }
+  function canvasVariant(loaded, maxDim, rotation, invert){
+    return new Promise(function(resolve){
+      try {
+        var scale = Math.min(1, maxDim / Math.max(loaded.width, loaded.height));
+        var w = Math.max(1, Math.round(loaded.width * scale));
+        var h = Math.max(1, Math.round(loaded.height * scale));
+        var swap = rotation === 90 || rotation === 270;
+        var canvas = document.createElement("canvas");
+        canvas.width = swap ? h : w;
+        canvas.height = swap ? w : h;
+        var ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.translate(canvas.width / 2, canvas.height / 2);
+        ctx.rotate(rotation * Math.PI / 180);
+        ctx.drawImage(loaded.img, -w / 2, -h / 2, w, h);
+        if (invert) {
+          var data = ctx.getImageData(0, 0, canvas.width, canvas.height);
+          var px = data.data;
+          for (var i = 0; i < px.length; i += 4) {
+            px[i] = 255 - px[i];
+            px[i + 1] = 255 - px[i + 1];
+            px[i + 2] = 255 - px[i + 2];
+          }
+          ctx.putImageData(data, 0, 0);
+        }
+        if (canvas.toBlob) {
+          canvas.toBlob(function(blob){
+            if (!blob) { resolve(null); return; }
+            try {
+              resolve(new File([blob], "scan-photo.jpg", { type:"image/jpeg" }));
+            } catch (e) {
+              resolve(blob);
+            }
+          }, "image/jpeg", 0.92);
+        } else {
+          resolve(null);
+        }
+      } catch (e) {
+        resolve(null);
+      }
+    });
+  }
+  /* Large iPhone photos often fail at full size: try a downscaled copy
+     first, then rotations and an inverted copy (foil strips), then the
+     original file. */
+  function imageAttempts(file){
+    return loadImageElement(file).then(function(loaded){
+      var big = Math.max(loaded.width, loaded.height) > 1800;
+      var specs = big
+        ? [[1600, 0, false], [1000, 0, false], [1600, 90, false],
+           [1600, 270, false], [1600, 0, true]]
+        : [[1600, 90, false], [1600, 270, false], [1600, 0, true]];
+      var variants = specs.map(function(spec){
+        return canvasVariant(loaded, spec[0], spec[1], spec[2]);
+      });
+      return Promise.all(variants).then(function(files){
+        URL.revokeObjectURL(loaded.url);
+        var attempts = files.filter(Boolean);
+        return big ? attempts.concat([file]) : [file].concat(attempts);
+      });
+    }).catch(function(){
+      return [file];
+    });
+  }
+  function decodeImageHtml5(file){
+    return loadScanner().then(function(){
+      var scanner = getScanner();
+      return imageAttempts(file).then(function(attempts){
+        var index = 0;
+        var next = function(){
+          if (index >= attempts.length) return Promise.resolve(null);
+          var attempt = attempts[index++];
+          return scanner.scanFile(attempt, false).then(function(text){
+            return text || next();
+          }).catch(function(){
+            return next();
+          });
+        };
+        return next();
       });
     });
   }
   function handleUpload(file){
     if (!file) return;
-    stopCamera();
     setStatus("uploadReading", false);
-    decodeImageNative(file).then(function(text){
-      if (text) return text;
-      return decodeImageZxing(file).catch(function(){ return null; });
+    stopCamera().then(function(){
+      return decodeImageNative(file).then(function(text){
+        if (text) return text;
+        return decodeImageHtml5(file);
+      });
     }).then(function(text){
       if (text) {
         setStatus("");
@@ -3310,8 +3560,9 @@
       } else {
         setStatus("uploadNoCode", true);
       }
-    }).catch(function(){
-      setStatus("uploadNoCode", true);
+    }).catch(function(err){
+      setStatus(cameraErrorKey(err) === "decoderFailed" ?
+        "decoderFailed" : "uploadNoCode", true);
     });
   }
 
@@ -3329,6 +3580,7 @@
     });
     el("scanUploadInput").setAttribute("aria-label", t().uploadBtn);
     if (statusKey) setStatus(statusKey, statusIsError);
+    setTorchButton(!el("scanTorchBtn").hidden);
     if (lastResult) renderResultBody();
     updateSummary();
     updateWhatsAppLinks();
@@ -3336,6 +3588,7 @@
 
   /* ---------- Events ---------- */
   el("scanCameraBtn").addEventListener("click", startCamera);
+  el("scanTorchBtn").addEventListener("click", toggleTorch);
   el("scanStopBtn").addEventListener("click", function(){
     stopCamera();
     setStatus("");
