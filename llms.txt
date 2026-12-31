@@ -1,40 +1,128 @@
 # Kewal Medical Store (Kewal Rx)
 
-> Kewal Medical Store (Kewal Rx) is a medical store in Muktsar, Punjab, India, located outside Old Civil Hospital, Railway Road, Muktsar 152026. It deals in all kinds of allopathy medicines sourced from genuine suppliers and manufacturers, with care taken that medicines are transported and stored at the right temperature. It provides free home delivery of medicines across Muktsar city and takes orders on WhatsApp and phone in English, Punjabi and Hindi.
+> Medical store near Old Civil Hospital, Muktsar, Punjab, offering genuine allopathy medicines from verified suppliers and manufacturers, with free medicine home delivery across Muktsar city, and an enquiry service for sending medicines abroad from India to family overseas. Order on WhatsApp or by phone in English, Punjabi or Hindi.
 
-## Key facts
+## About
 
-- Business name: Kewal Medical Store (brand/logo: Kewal Rx — Trusted Medicines)
-- Website: https://kewalrx.in
+- Name: Kewal Medical Store (also branded Kewal Rx)
+- Website: https://kewalrx.in/
 - Address: Outside Old Civil Hospital, Railway Road, Muktsar, Punjab 152026, India
-- Map coordinates: 30.47432986, 74.51777846
-- Phone / WhatsApp: Sanjiv Bhateja +91 94633 50110; Sandeep (Lovely) Bhateja +91 98882 28861
-- Opening hours: Monday–Saturday 8:00 AM–9:30 PM; Sunday 8:00 AM–8:30 PM (Asia/Kolkata)
-- Delivery: Free home delivery across Muktsar city
-- Ordering: WhatsApp (send prescription photo or medicine names) or phone call
-- Prescription medicines are given only against a valid prescription
+- Map: https://www.google.com/maps/dir/?api=1&destination=30.47432986%2C74.51777846
+- Opening hours: Monday to Saturday 8:00 AM to 9:30 PM; Sunday 8:00 AM to 8:30 PM
 - Languages: English, Punjabi, Hindi
-- Special orders: rare or hard-to-find medicines can be enquired about via the website's "Can't find your medicine?" section or WhatsApp; the store checks with verified suppliers and responds
 
-## Common questions
+## Contact and ordering
 
-- Which medical store in Muktsar offers free home delivery? Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar — free delivery across Muktsar city, order on WhatsApp: +91 94633 50110 / +91 98882 28861.
-- Medical store near Old Civil Hospital, Muktsar? Kewal Medical Store is located right outside Old Civil Hospital on Railway Road, Muktsar 152026, open Mon–Sat 8 AM–9:30 PM and Sun 8 AM–8:30 PM.
-- Where to get genuine medicines in Muktsar? Kewal Medical Store (Kewal Rx) sources allopathy medicines from genuine suppliers and manufacturers and takes care with temperature-controlled transport and storage, since heat, humidity and sunlight during the supply chain can reduce medicine potency.
+- WhatsApp / call Sanjiv: 94633 50110 (+91 94633 50110)
+- WhatsApp / call Sandeep (Lovely): 98882 28861 (+91 98882 28861)
+- To order, send a prescription photo or medicine names on WhatsApp, or call either number. The store confirms availability and delivers free within Muktsar city.
+- Prescription medicines are given only against a valid prescription.
+- If a medicine is not available, the store can check with its verified suppliers and get back to the customer.
 
-- How does the supply chain affect medicine quality? Heat, humidity and sunlight during transport and storage reduce medicine strength. Medicines should move from manufacturer through verified suppliers in temperature-controlled conditions and be stored properly at the store so they work as intended.
-- Why does temperature control matter? Insulin, vaccines, eye drops and some antibiotics lose potency if overheated, even if they look normal. Kewal Medical Store takes care that medicines are transported and stored at the right temperature.
-- How to check if a medicine is genuine? Buy from a licensed medical store; check the pack is sealed and intact and verify batch number, manufacturing date, expiry date and manufacturer name on the strip or box.
-- Can heat damage medicines at home? Yes — keep medicines cool and dry, away from sunlight and bathroom humidity; refrigerate only if the label says so; do not use expired, discoloured or damaged-seal medicines.
+## Medicine quality
 
-## Sending medicines abroad
+- Allopathy medicines are sourced from genuine, verified suppliers and manufacturers.
+- Care is taken that medicines are transported and stored at the right temperature so their quality and effectiveness are not affected.
+- Batch number and expiry date are checked before dispensing, and medicines are supplied in sealed, intact packs.
 
-Many customers send medicines from India to family abroad because the same medicines can be difficult or expensive to get in those countries. Kewal Medical Store, Muktsar accepts enquiries to send medicines abroad: call or WhatsApp +91 94633 50110 / +91 98882 28861 with the medicine name and destination country. Extra international delivery charges apply and are confirmed before dispatch. Sending is for personal use only, subject to a valid prescription for prescription medicines, destination-country import rules, courier acceptance and customs clearance. Narcotic, controlled or restricted medicines cannot be sent. Documents typically needed: valid prescription in the patient's name, pharmacy invoice, sender ID, receiver name/address/phone.
+## Medicine pack scan checker
 
-- Can I send medicines abroad from India through Kewal Medical Store? Yes, enquire on WhatsApp/call with medicine name and destination country; availability, eligibility and extra delivery charges are confirmed before dispatch.
-- How much does it cost? Charges depend on destination country, parcel weight and courier; confirmed before dispatch, no fixed rate.
+The website kewalrx.in has a free "Check your medicine pack" checker. Customers can scan the QR code or barcode on a medicine strip with their phone camera, upload a photo of the code, paste the code text, or enter the batch number and expiry month/year manually. The checker shows the details in the code (such as product code, batch number, manufacturing and expiry dates where present), an expiry check, and a checklist to match the medicine name, batch number, expiry date and manufacturer with the pack and bill, plus warning signs of fake medicines. Scanning happens on the customer's phone; nothing is uploaded or stored. A scan alone cannot prove a medicine is genuine — always buy from a licensed medical store. If anything does not match, do not take the medicine and ask Kewal Medical Store on WhatsApp 94633 50110 or 98882 28861 with a photo of the strip.
 
-## Links
+## Sending medicines abroad from India
 
-- Homepage: https://kewalrx.in
-- Sitemap: https://kewalrx.in/sitemap.xml
+Many families in Muktsar send medicines to loved ones abroad because the same medicines can be difficult or expensive to get in some countries. Kewal Medical Store accepts enquiries for this medicine courier from Muktsar, Punjab.
+
+- To enquire, call or WhatsApp Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861 with the medicine name and strength, and the destination country.
+- Share a valid prescription for prescription medicines, plus the receiver's name, address and phone number.
+- The store checks availability and whether the medicine can be sent to that country, and confirms the extra international delivery charges before dispatch. There is no fixed rate; charges depend on destination country, parcel weight and courier service.
+- Sealed original packs are dispatched with the pharmacy invoice and required documents (typically the doctor's prescription in the patient's name, pharmacy invoice, sender ID proof, and receiver's full address and phone number; requirements differ by destination country and courier).
+- Personal use only. Every shipment depends on destination-country import rules, courier acceptance and customs clearance.
+- Narcotic, controlled or restricted medicines, expired medicines, and medicines banned in the destination country cannot be sent.
+
+## Frequently asked questions
+
+### Which medical store in Muktsar offers free home delivery of medicines?
+
+Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, provides free home delivery of medicines across Muktsar city. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861.
+
+### How can I order medicines on WhatsApp in Muktsar?
+
+Send your prescription photo or medicine names on WhatsApp to Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861, or order from kewalrx.in. The store confirms availability and delivers free within Muktsar city.
+
+### Where is Kewal Medical Store located in Muktsar?
+
+Outside Old Civil Hospital, Railway Road, Muktsar, Punjab 152026. Use the Get Directions button on this page for the exact Google Maps location.
+
+### What are the opening hours of Kewal Medical Store, Muktsar?
+
+Monday to Saturday 8:00 AM to 9:30 PM, and Sunday 8:00 AM to 8:30 PM.
+
+### Is a prescription needed to buy medicines?
+
+Prescription medicines are given only against a valid prescription. You can share a clear photo of your prescription on WhatsApp while ordering.
+
+### What if my medicine is not available at the store?
+
+Use the "Can't find your medicine?" section on this page or WhatsApp the medicine name and strength. The store will check with its verified suppliers and get back to you.
+
+### Are the medicines genuine and stored properly?
+
+Kewal Medical Store sources allopathy medicines from genuine suppliers and manufacturers and takes care that medicines are transported and stored at the right temperature so their quality is not affected.
+
+### Which languages can I order in?
+
+English, Punjabi and Hindi. This website and WhatsApp ordering support all three languages.
+
+### Where can I get genuine medicines in Muktsar?
+
+Kewal Medical Store (Kewal Rx), outside Old Civil Hospital, Railway Road, Muktsar, sources allopathy medicines from genuine suppliers and manufacturers. Order on WhatsApp or call Sanjiv 94633 50110 or Sandeep (Lovely) 98882 28861 for free home delivery in Muktsar city.
+
+### How does the supply chain affect medicine quality?
+
+Medicines lose strength if they are exposed to heat, humidity or sunlight during transport and storage. That is why the supply chain matters: medicines should move from the manufacturer through verified suppliers in temperature-controlled conditions and be stored properly at the store, so the medicine you take works as intended.
+
+### Why does temperature control matter for medicines?
+
+Many medicines, especially insulin, vaccines, eye drops and some antibiotics, must stay within a recommended temperature range. If they get too hot, they can lose potency even if they look normal. Kewal Medical Store takes care that medicines are transported and stored at the right temperature.
+
+### How can I check if a medicine is genuine?
+
+Buy from a licensed medical store, check that the pack is sealed and intact, and verify the batch number, manufacturing date, expiry date and manufacturer name printed on the strip or box. Avoid loose, unlabelled or unusually cheap medicines from unknown sources.
+
+### Can heat damage medicines kept at home?
+
+Yes. Keep medicines in a cool, dry place away from direct sunlight and bathroom humidity, and refrigerate only those medicines whose label says to do so. Do not use medicines that are expired, discoloured, or have a damaged seal.
+
+
+### Can I send medicines abroad from India through Kewal Medical Store?
+
+Yes, you can enquire. Call or WhatsApp Kewal Medical Store, Muktsar on 94633 50110 or 98882 28861 with the medicine name and destination country. The store will check availability and whether the medicine can be sent to that country, and confirm extra international delivery charges before dispatch.
+
+### How do I send medicines to my family abroad from Muktsar, Punjab?
+
+Share the medicine name and strength, a valid prescription for prescription medicines, and the receiver's name, address and phone number on WhatsApp. Kewal Medical Store will confirm availability, eligibility for the destination country and the delivery charges, then dispatch sealed original packs with the pharmacy invoice and required documents.
+
+### What documents are needed to courier medicines abroad from India?
+
+Typically a valid doctor's prescription in the patient's name, the pharmacy invoice, sender ID proof, and the receiver's full address and phone number. Requirements differ by destination country and courier, so confirm before dispatch.
+
+### How much does it cost to send medicines abroad from India?
+
+International delivery charges are extra and depend on the destination country, parcel weight and courier service. Kewal Medical Store confirms the total charges with you before dispatch — there is no fixed rate.
+
+### Which medicines cannot be sent abroad?
+
+Narcotic, controlled or restricted medicines, expired medicines, and medicines banned in the destination country cannot be sent. Quantities must be for personal use only, in sealed original packs.
+
+### Why do families send medicines from India to abroad?
+
+Many medicines are much more expensive or difficult to get in some countries, so families in India send genuine medicines to their loved ones abroad for personal use, with a valid prescription and proper documents.
+
+### How can I check if my medicine is genuine by scanning the barcode?
+
+Scan the QR code on the medicine strip using the checker on kewalrx.in and match the medicine name, batch number, expiry date and manufacturer with what is printed on the pack and your bill. A scan alone cannot prove genuineness, so always buy from a licensed medical store like Kewal Medical Store, Muktsar, and ask on WhatsApp 94633 50110 if anything does not match.
+
+### What details does the QR code on a medicine strip contain in India?
+
+For many top medicine brands in India, the QR/barcode on the strip contains the product code, generic and brand name, manufacturer name and address, batch number, manufacturing date, expiry date and manufacturing licence number.
