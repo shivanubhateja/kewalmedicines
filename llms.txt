@@ -25,10 +25,6 @@
 - Care is taken that medicines are transported and stored at the right temperature so their quality and effectiveness are not affected.
 - Batch number and expiry date are checked before dispensing, and medicines are supplied in sealed, intact packs.
 
-## Medicine pack scan checker
-
-The website kewalrx.in has a free "Check your medicine pack" checker. Customers can scan the QR code or barcode on a medicine strip with their phone camera, upload a photo of the code, paste the code text, or enter the batch number and expiry month/year manually. The checker shows the details in the code (such as product code, batch number, manufacturing and expiry dates where present), an expiry check, and a checklist to match the medicine name, batch number, expiry date and manufacturer with the pack and bill, plus warning signs of fake medicines. Scanning happens on the customer's phone; nothing is uploaded or stored. A scan alone cannot prove a medicine is genuine — always buy from a licensed medical store. If anything does not match, do not take the medicine and ask Kewal Medical Store on WhatsApp 94633 50110 or 98882 28861 with a photo of the strip.
-
 ## Sending medicines abroad from India
 
 Many families in Muktsar send medicines to loved ones abroad because the same medicines can be difficult or expensive to get in some countries. Kewal Medical Store accepts enquiries for this medicine courier from Muktsar, Punjab.
@@ -119,10 +115,3 @@ Narcotic, controlled or restricted medicines, expired medicines, and medicines b
 
 Many medicines are much more expensive or difficult to get in some countries, so families in India send genuine medicines to their loved ones abroad for personal use, with a valid prescription and proper documents.
 
-### How can I check if my medicine is genuine by scanning the barcode?
-
-Scan the QR code on the medicine strip using the checker on kewalrx.in and match the medicine name, batch number, expiry date and manufacturer with what is printed on the pack and your bill. A scan alone cannot prove genuineness, so always buy from a licensed medical store like Kewal Medical Store, Muktsar, and ask on WhatsApp 94633 50110 if anything does not match.
-
-### What details does the QR code on a medicine strip contain in India?
-
-For many top medicine brands in India, the QR/barcode on the strip contains the product code, generic and brand name, manufacturer name and address, batch number, manufacturing date, expiry date and manufacturing licence number.
